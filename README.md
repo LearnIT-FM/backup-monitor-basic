@@ -16,8 +16,6 @@ backup-monitor-basic/
 │ ├─ backup.sh
 │ └─ monitor.sh
 ├─ README.md
-├─ LICENSE
-└─ .gitignore
 
 ##Instalacja
 ```bash
